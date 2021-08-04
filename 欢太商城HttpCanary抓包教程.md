@@ -1,9 +1,9 @@
 ### 首先在搜索引擎 或者Google play  搜索 HttpCanary 下载安装（免费版即可，无需破解/付费）
 #### 1. 下载安装打开后，进入设置，目标应用 选择 欢太商城 步骤如图：
 <center class="half">
-   <img src="https://z3.ax1x.com/2021/08/04/fAOZKx.jpg" width="300"/>
-   <img src="https://z3.ax1x.com/2021/08/04/fAjljI.jpg" width="300"/>
-   <img src="https://z3.ax1x.com/2021/08/04/fAjtUS.jpg" width="300"/>
+   <img src="https://z3.ax1x.com/2021/08/04/fAOZKx.jpg" width="200"/>
+   <img src="https://z3.ax1x.com/2021/08/04/fAjljI.jpg" width="200"/>
+   <img src="https://z3.ax1x.com/2021/08/04/fAjtUS.jpg" width="200"/>
 </center>
 
 #### 2. HttpCanary设置完成后，先打开欢太商城APP，登录后，切换到首页，然后再切回HttpCanary点击开始抓包，按返回。
