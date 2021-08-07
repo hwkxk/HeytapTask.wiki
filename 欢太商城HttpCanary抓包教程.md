@@ -1,5 +1,5 @@
 ### 首先自行在搜索引擎搜索 HttpCanary 下载安装（免费版即可，无需破解/付费）
-#### 1. 下载安装打开后，进入设置，目标应用 选择 欢太商城 步骤如图：
+#### 1. 下载安装打开后，直接进入设置(不需要安装证书 测试安卓11都行)，目标应用 选择 欢太商城 步骤如图：
 <center class="half">
    <img src="https://z3.ax1x.com/2021/08/04/fAOZKx.jpg" width="220"/>
    <img src="https://z3.ax1x.com/2021/08/04/fAjljI.jpg" width="220"/>
